@@ -61,6 +61,10 @@ jobs:
           done
           echo "alive workers: $alive"; exit 1
       - run: docker exec spark-master spark-submit jobs/cluster_check.py --executors 2
+      - name: project 2 train and deploy jobs on the cluster
+        run: |
+          docker exec spark-master spark-submit /opt/spark/projects/02-sales-forecast/jobs/train.py --model /opt/spark/output/sales_model
+          docker exec spark-master spark-submit /opt/spark/projects/02-sales-forecast/jobs/deploy.py --model /opt/spark/output/sales_model --out /opt/spark/output/forecast.csv
       - name: project 4 job on the cluster
         run: docker exec spark-master spark-submit projects/04-stock-statistics/jobs/dow_tests.py --tickers MSFT AAPL KO --out /opt/spark/output/04-stock-statistics
       - name: application shows up in the history server
