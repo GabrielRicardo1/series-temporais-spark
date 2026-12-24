@@ -1,0 +1,6 @@
+,"MAE log, 33 meses","MAE log, 21 meses reais"
+ingênua sazonal,0.034486,0.031867
+média dos últimos 12 meses,0.033140,0.033231
+ingênua (último mês),0.039065,0.037134
+regressão do curso,0.057717,0.042940
+drift,0.090926,0.066000
