@@ -10,6 +10,9 @@ Every model is compared with the naive and seasonal naive forecasts and evaluate
 
 | # | project | techniques | outcome |
 |---|---|---|---|
+| 01 | [Active users on a website](projects/01-active-users) | decomposition, ADF and KPSS, log, Box-Cox and differencing, exponential smoothing, ARIMA, SARIMAX, weekly expanding-window backtest, hour-of-week regression | The course compares RMSE in log against RMSE in users; on one scale its ARIMA ties with the naive forecast and the 24-hour seasonal naive beats all five course models. Over 13 weekly origins an hour-of-week model with trend has MAE 67 against 85 for the weekly seasonal naive and 139 for the course SARIMAX, and it also wins on hourly Wikipedia pageviews (14% lower MAE) |
+
+![One validation week: observed, course SARIMAX, weekly seasonal naive and the hour-of-week model, project 1](projects/01-active-users/figures/validation_week.png)
 
 ## Local Spark cluster
 
