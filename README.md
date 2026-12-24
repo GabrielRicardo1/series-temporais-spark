@@ -1,15 +1,17 @@
-# Séries temporais e real-time analytics com Spark
+# Time series and real-time analytics with Spark
 
-Anotações e projetos do curso Modelagem de Séries Temporais e Real-Time Analytics com Apache Spark e Databricks, um dos seis da Formação Cientista de Dados 4.0 da Data Science Academy.
+**English** · [Português](README.pt-BR.md)
 
-Mesmo método dos outros cursos: cada modelo é comparado com a previsão ingênua e avaliado só no futuro (janela expansiva, nunca sorteando linhas), e os erros do material ficam documentados junto com a correção. As séries reais vêm do Banco Central e da B3.
+Notes and projects from the course Time Series Modeling and Real-Time Analytics with Apache Spark and Databricks, one of the six courses in the Data Science Academy's Data Scientist 4.0 program.
 
-## Projetos
+Every model is compared with the naive and seasonal naive forecasts and evaluated only on data after the forecast origin (expanding window, never shuffled rows). The shared pieces for that live in [`tslib`](tslib): metrics (MAE, RMSE, sMAPE, MASE), baselines and the backtest loop. Where the course data is synthetic or unclear, the project also runs on a public series (ONS electricity load, Wikimedia pageviews, B3 quotes). Notebook text and charts are in Portuguese; code, file names and comments are in English.
 
-| # | projeto | técnicas | o que saiu dele |
+## Projects
+
+| # | project | techniques | outcome |
 |---|---|---|---|
 
-## Como rodar
+## Running it
 
 ```
 python -m venv .venv
@@ -18,3 +20,5 @@ pip install -r requirements.txt
 python -m pytest
 jupyter lab
 ```
+
+PySpark needs Java 17 or later. On Windows, Spark cannot write files (parquet, checkpoints, streaming) without `winutils.exe` under `HADOOP_HOME`; the tests that write are skipped there and run in CI on Linux.

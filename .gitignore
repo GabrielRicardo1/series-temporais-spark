@@ -7,6 +7,12 @@ venv/
 Thumbs.db
 desktop.ini
 .pytest_cache/
-modelos/
 *.joblib
 *.pkl
+models/
+data/raw/
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+mlruns/

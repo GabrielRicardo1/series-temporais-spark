@@ -2,13 +2,10 @@ numpy
 pandas
 scipy
 statsmodels
-pmdarima
-prophet
 scikit-learn
 pyspark
 pyarrow
 requests
 matplotlib
-seaborn
 jupyter
 pytest
