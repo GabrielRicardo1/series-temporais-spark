@@ -17,6 +17,12 @@ Todo modelo é comparado com a previsão ingênua e a ingênua sazonal e avaliad
 
 ![p-valor do teste de Granger, Microsoft para Apple, em quatro versões do teste, projeto 4](projects/04-stock-statistics/figures/granger_specs.png)
 
+## Estudos de caso
+
+| # | estudo de caso | técnicas | o que saiu dele |
+|---|---|---|---|
+| 1 | [Pipeline PostgreSQL, Airbyte e Databricks](case-studies/databricks-pipeline) (parte 1) | origem PostgreSQL (Docker, SQL), replicação com Airbyte para o Databricks, PySpark sobre as tabelas replicadas, metadados do Airbyte e deduplicação no modo append, JDBC, conferências de integridade, saveAsTable | O Airbyte grava NUMERIC(10,2) como decimal(38,10) e o curso converte o faturamento para float; o pipeline devolve os tipos da origem e confere a integridade referencial que o lakehouse não garante (as duas tabelas vieram de sincronizações com 31 minutos de diferença). As seis vendas são anteriores ao cadastro do cliente, porque data_cadastro assume a data da carga |
+
 ## Cluster Spark local
 
 Em [cluster/](cluster) está o cluster standalone multinó do capítulo 8, com Docker Compose (master, workers, history server; testado no CI) e uma versão em PowerShell que sobe a mesma topologia direto no Windows.

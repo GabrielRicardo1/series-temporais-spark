@@ -11,3 +11,4 @@ jupyter
 pytest
 arch
 yfinance
+psycopg[binary]

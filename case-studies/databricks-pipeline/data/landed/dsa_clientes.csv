@@ -1,0 +1,6 @@
+_airbyte_raw_id,_airbyte_extracted_at,_airbyte_meta,_airbyte_generation_id,nome,email,cidade,estado,telefone,cliente_id,data_cadastro
+cda5b5fe-eca8-4072-b9fb-d177a48e8cce,2024-11-23T22:33:44.388Z,"{""sync_id"":2,""changes"":[]}",1,Bob Silva,joao.silva@dsateste.com,Fortaleza,CE,11999999999,1,2024-11-23
+d7a07188-cc02-4c6a-b0a8-c7ec1dc499f3,2024-11-23T22:33:44.388Z,"{""sync_id"":2,""changes"":[]}",1,Maria Oliveira,maria.oliveira@dsateste.com,Rio de Janeiro,RJ,21988888888,2,2024-11-23
+11e87c09-9615-4a95-9361-4964c14fd3f9,2024-11-23T22:33:44.388Z,"{""sync_id"":2,""changes"":[]}",1,Carlos Santos,carlos.santos@dsateste.com,Belo Horizonte,MG,31977777777,3,2024-11-23
+7cd3d060-9953-488a-ab9a-985767f9da0b,2024-11-23T22:33:44.388Z,"{""sync_id"":2,""changes"":[]}",1,Ana Costa,ana.costa@dsateste.com,Curitiba,PR,41966666666,4,2024-11-23
+0c981916-936e-4e64-bfc8-4af3c6afe45f,2024-11-23T22:33:44.388Z,"{""sync_id"":2,""changes"":[]}",1,Paula Souza,paula.souza@dsateste.com,Porto Alegre,RS,51955555555,5,2024-11-23

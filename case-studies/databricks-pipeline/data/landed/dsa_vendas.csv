@@ -1,0 +1,7 @@
+_airbyte_raw_id,_airbyte_extracted_at,_airbyte_meta,_airbyte_generation_id,produto,venda_id,cliente_id,data_venda,quantidade,valor_total
+b9b5e6b6-9030-420c-b5e6-9618dbc0bad9,2024-11-23T22:02:01.819Z,"{""sync_id"":1,""changes"":[]}",0,Smartphone,1,1,2024-11-20,1,150.0000000000
+57edf51e-2cc2-43ef-809b-53b8ea761fb5,2024-11-23T22:02:01.819Z,"{""sync_id"":1,""changes"":[]}",0,Notebook,2,1,2024-11-21,1,300.0000000000
+113496fa-bb98-43c2-b310-0af016c5785c,2024-11-23T22:02:01.819Z,"{""sync_id"":1,""changes"":[]}",0,Livro,3,2,2024-11-20,2,50.0000000000
+eaba70e8-0ed5-4fa6-9f34-137375079704,2024-11-23T22:02:01.819Z,"{""sync_id"":1,""changes"":[]}",0,Monitor,4,3,2024-11-19,1,200.0000000000
+52980b54-00fb-4620-b77c-50e8e1ff9a7e,2024-11-23T22:02:01.819Z,"{""sync_id"":1,""changes"":[]}",0,Teclado,5,4,2024-11-18,2,80.0000000000
+e53a8f99-4d27-40a5-9431-8a0385078504,2024-11-23T22:02:01.819Z,"{""sync_id"":1,""changes"":[]}",0,Mouse,6,5,2024-11-20,4,120.0000000000

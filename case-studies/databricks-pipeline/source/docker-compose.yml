@@ -1,0 +1,24 @@
+# The course runs the source database with a single `docker run`; this is the same
+# container as a compose file, loading sql/ on first start.
+# Credentials are the course's example values, for a throwaway local database.
+services:
+  db-dsa-fonte:
+    image: postgres:17
+    container_name: db-dsa-fonte
+    environment:
+      POSTGRES_USER: dbadmin
+      POSTGRES_PASSWORD: dbadmin123
+      POSTGRES_DB: postgresDSADB
+    ports:
+      - "5435:5432"
+    volumes:
+      - ../sql:/docker-entrypoint-initdb.d:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dbadmin -d postgresDSADB"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:

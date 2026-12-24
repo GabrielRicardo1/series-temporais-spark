@@ -17,6 +17,12 @@ Every model is compared with the naive and seasonal naive forecasts and evaluate
 
 ![p-value of the Granger test, Microsoft to Apple, under four versions of the test, project 4](projects/04-stock-statistics/figures/granger_specs.png)
 
+## Case studies
+
+| # | case study | techniques | outcome |
+|---|---|---|---|
+| 1 | [PostgreSQL, Airbyte and Databricks pipeline](case-studies/databricks-pipeline) (part 1) | PostgreSQL source (Docker, SQL), Airbyte replication to Databricks, PySpark over the landed tables, Airbyte metadata and append-mode dedup, JDBC, integrity checks, saveAsTable | Airbyte lands NUMERIC(10,2) as decimal(38,10) and the course casts revenue to float; the pipeline restores the source types and checks the referential integrity the lakehouse does not enforce (the two tables came from syncs 31 minutes apart). All six sales predate the customer's signup date, because data_cadastro defaults to the load date |
+
 ## Local Spark cluster
 
 [cluster/](cluster) has the multi-node standalone cluster from chapter 8, with Docker Compose (master, workers, history server; tested in CI) and a PowerShell version that runs the same topology natively on Windows.
