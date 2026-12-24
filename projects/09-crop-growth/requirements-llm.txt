@@ -1,0 +1,4 @@
+# Optional, for jobs/llm_notes.py (not used by the tests). CPU-only torch is enough:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.6
+transformers>=5.0

@@ -1,0 +1,20 @@
+
+    Você está analisando um conjunto de dados sobre o crescimento de diferentes culturas agrícolas (milho, soja, trigo).
+    Cada registro inclui variáveis como temperatura, umidade, tipo de solo e crescimento diário.
+
+    Dados resumidos para análise:
+    Estatísticas de crescimento para o mês de Julho:
+Cultura: milho, Solo: arenoso, Média de Temperatura: 24.21°C, Média de Umidade: 56.17%, Média de Crescimento: 2.05 cm/dia
+Cultura: milho, Solo: argiloso, Média de Temperatura: 24.38°C, Média de Umidade: 54.07%, Média de Crescimento: 1.80 cm/dia
+Cultura: milho, Solo: siltoso, Média de Temperatura: 24.21°C, Média de Umidade: 51.71%, Média de Crescimento: 1.89 cm/dia
+Cultura: soja, Solo: arenoso, Média de Temperatura: 26.31°C, Média de Umidade: 57.35%, Média de Crescimento: 1.99 cm/dia
+Cultura: soja, Solo: argiloso, Média de Temperatura: 25.82°C, Média de Umidade: 60.27%, Média de Crescimento: 1.94 cm/dia
+Cultura: soja, Solo: siltoso, Média de Temperatura: 24.90°C, Média de Umidade: 53.43%, Média de Crescimento: 1.99 cm/dia
+Cultura: trigo, Solo: arenoso, Média de Temperatura: 23.29°C, Média de Umidade: 57.50%, Média de Crescimento: 2.11 cm/dia
+Cultura: trigo, Solo: argiloso, Média de Temperatura: 24.67°C, Média de Umidade: 52.88%, Média de Crescimento: 1.88 cm/dia
+Cultura: trigo, Solo: siltoso, Média de Temperatura: 26.14°C, Média de Umidade: 52.35%, Média de Crescimento: 2.00 cm/dia
+
+
+    Baseado nesses dados, responda a pergunta abaixo fornecendo sugestões:
+    Quais condições de temperatura e umidade são ideais para o crescimento do milho?
+    

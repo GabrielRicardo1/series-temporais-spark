@@ -1,0 +1,7 @@
+state,crop,origins,first_origin,last_origin,mape_naive,mape_trend,mape_climate,climate_wins
+PR,milho,12,2013,2024,16.694,15.756,16.714,7
+PR,soja,12,2013,2024,17.848,11.813,12.357,5
+PR,trigo,12,2013,2024,15.113,12.0,13.756,6
+RS,milho,12,2013,2024,17.44,29.266,17.585,9
+RS,soja,12,2013,2024,31.378,28.19,17.43,6
+RS,trigo,12,2013,2024,47.467,32.034,24.533,9

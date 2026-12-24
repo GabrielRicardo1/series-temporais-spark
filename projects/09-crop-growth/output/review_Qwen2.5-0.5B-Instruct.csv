@@ -1,0 +1,10 @@
+kind,state,crop,correct,problem
+course,,milho,no,"lê o R² de 0,985% como rendimento de 98,5% e apresenta a melhor faixa como boa condição"
+course,,soja,no,"diz que há boa correlação e recomenda 20-25 °C e 40-50%, o que o sistema pedia para não fazer"
+course,,trigo,no,"lê R² de 0,29% como 29% da variância explicada e p = 0,784 como confiança acima de 95%"
+real,PR,milho,no,"chama o efeito da chuva (1,447%) de umidade e o limite do intervalo de temperatura média de 14,47 °C; inventa região central"
+real,PR,soja,no,"não diz o efeito da chuva; troca as variáveis (rain_pct como calor) e trata o período do backtest como o dos dados"
+real,PR,trigo,no,"lê os limites do intervalo do efeito como chuva em mm por mês e a inclinação da máxima como temperatura média"
+real,RS,milho,no,"chama 2005, a seca, de ano mais chuvoso e lê inclinações como temperaturas"
+real,RS,soja,no,"diz que a soja cresceu mais rápido com chuva no outono e inverno de 2005; foi a pior safra, por seca de verão"
+real,RS,trigo,no,"lê o efeito da máxima (-7,867% por °C) como baixa precipitação"

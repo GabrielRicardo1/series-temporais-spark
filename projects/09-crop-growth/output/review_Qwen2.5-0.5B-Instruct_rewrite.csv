@@ -1,0 +1,10 @@
+kind,state,crop,correct,problem
+course,,milho,yes,"copia o rascunho, só tira o espaço de 25-30 °C"
+course,,soja,no,"'Asoja'; diz que temperatura e umidade influenciam o crescimento, troca a faixa do primeiro semestre por '20°C e 40-50%' e inventa uma segunda melhor faixa"
+course,,trigo,no,"R² de 0,3% vira crescimento de 0,3% por dia; 0,08 cm/dia vira a média da cultura; o 12º lugar fica 'entre os primeiros semestres'"
+real,PR,milho,no,"25 safras viram '25 dias de chuva'; o efeito de -1,6% por °C vira aumento de 1,6 °C na temperatura"
+real,PR,soja,no,"'Asofro' no lugar de Paraná, 25 safras viram '25 dias úmidos', chuva vira 'drenagem'; o erro de 12,4% vira variação acima da tendência"
+real,PR,trigo,no,"o efeito de -1,1% vira melhoria de 1,1% e o estado ganha 'alta produção'"
+real,RS,milho,no,"o teto do intervalo da chuva (22,5%) vira efeito da temperatura; o piso (12,2) vira chuva em mm/dia de 2005"
+real,RS,soja,no,"o teto do intervalo (24,2%) vira efeito da temperatura; o erro de 17,4% vira tendência acima da média; o erro de 28,2% vira previsão de rendimento maior"
+real,RS,trigo,no,"'1 °C acima da média' sem o efeito; 2006 com '43% menos chuva', número que é a queda do rendimento"
