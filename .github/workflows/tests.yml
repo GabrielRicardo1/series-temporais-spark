@@ -37,6 +37,8 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
+      - name: project-specific requirements
+        run: for f in projects/*/requirements.txt; do pip install -r "$f"; done
       - run: pytest -q
       - name: Databricks case study reading PostgreSQL over JDBC
         run: python case-studies/databricks-pipeline/run_pipeline.py --source postgres --out /tmp/pipeline-out

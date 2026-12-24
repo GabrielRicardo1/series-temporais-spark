@@ -1,0 +1,11 @@
+{
+  "rows_train": 93,
+  "rows_test": 7,
+  "epochs": 15,
+  "batch_size": 1,
+  "units": 64,
+  "seed": 123,
+  "threshold": 0.8,
+  "max_error_train": 0.0814,
+  "max_error_test": 0.0738
+}

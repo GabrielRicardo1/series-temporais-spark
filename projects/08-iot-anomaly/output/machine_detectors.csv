@@ -1,0 +1,7 @@
+detector,janelas_detectadas,alarmes_falsos_min,alarmes_falsos_max,por_semana
+"1 curso: 1 leitura, limiar 0,8",2 de 4,1,2,0.19541511171424414
+"2 1 leitura, limiar do treino",4 de 4,31,37,3.517472010856395
+3 janelas de 1 h,3 a 4 de 4,21,33,3.224349343285029
+4 janelas de 3 h,4 de 4,30,44,4.006009790142005
+5 |z| acima do treino,4 de 4,6,6,0.5862453351427325
+6 abaixo do mínimo do treino,4 de 4,5,5,0.48853777928561043
