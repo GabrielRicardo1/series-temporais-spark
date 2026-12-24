@@ -16,3 +16,4 @@ metastore_db/
 derby.log
 checkpoints/
 mlruns/
+cluster/output/

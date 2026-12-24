@@ -11,6 +11,10 @@ Todo modelo é comparado com a previsão ingênua e a ingênua sazonal e avaliad
 | # | projeto | técnicas | o que saiu dele |
 |---|---|---|---|
 
+## Cluster Spark local
+
+Em [cluster/](cluster) está o cluster standalone multinó do capítulo 8, com Docker Compose (master, workers, history server; testado no CI) e uma versão em PowerShell que sobe a mesma topologia direto no Windows.
+
 ## Como rodar
 
 ```

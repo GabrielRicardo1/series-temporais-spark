@@ -1,0 +1,70 @@
+name: spark-cluster
+
+# Worker size is fixed on purpose: by default every worker offers all the host's cores
+# and memory, so two workers on one machine would promise twice what exists.
+x-spark-env: &spark-env
+  SPARK_MASTER_HOST: spark-master
+  SPARK_MASTER_PORT: "7077"
+  SPARK_WORKER_CORES: ${SPARK_WORKER_CORES:-2}
+  SPARK_WORKER_MEMORY: ${SPARK_WORKER_MEMORY:-2g}
+
+services:
+  spark-master:
+    container_name: spark-master
+    build: .
+    image: spark-cluster:3.5.6
+    command: master
+    environment: *spark-env
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8080"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - ../jobs:/opt/spark/jobs:ro
+      - ../../projects:/opt/spark/projects:ro
+      - ../output:/opt/spark/output
+      - spark-events:/opt/spark/spark-events
+    ports:
+      - "9090:8080"
+      - "7077:7077"
+      - "4040:4040"
+
+  spark-worker:
+    image: spark-cluster:3.5.6
+    command: worker
+    environment: *spark-env
+    depends_on:
+      spark-master:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8081"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - ../jobs:/opt/spark/jobs:ro
+      - ../../projects:/opt/spark/projects:ro
+      - ../output:/opt/spark/output
+      - spark-events:/opt/spark/spark-events
+
+  spark-history:
+    container_name: spark-history
+    image: spark-cluster:3.5.6
+    command: history
+    environment: *spark-env
+    depends_on:
+      spark-master:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:18080"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - spark-events:/opt/spark/spark-events
+    ports:
+      - "18080:18080"
+
+volumes:
+  spark-events:

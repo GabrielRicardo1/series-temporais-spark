@@ -23,3 +23,34 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
       - run: pytest -q
+
+  cluster:
+    # The multi-node cluster from cluster/docker: master, two workers and the history server
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cluster/docker
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up -d --build --scale spark-worker=2 --wait --wait-timeout 300
+      - name: two workers registered
+        run: |
+          for i in $(seq 30); do
+            alive=$(curl -fs http://localhost:9090/json/ | python3 -c "import json,sys; print(json.load(sys.stdin)['aliveworkers'])")
+            [ "$alive" = "2" ] && exit 0
+            sleep 2
+          done
+          echo "alive workers: $alive"; exit 1
+      - run: docker exec spark-master spark-submit jobs/cluster_check.py --executors 2
+      - name: application shows up in the history server
+        run: |
+          for i in $(seq 30); do
+            n=$(curl -fs http://localhost:18080/api/v1/applications | python3 -c "import json,sys; print(len(json.load(sys.stdin)))")
+            [ "$n" -ge 1 ] && exit 0
+            sleep 2
+          done
+          exit 1
+      - if: failure()
+        run: docker compose logs
+      - if: always()
+        run: docker compose down -v

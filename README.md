@@ -11,6 +11,10 @@ Every model is compared with the naive and seasonal naive forecasts and evaluate
 | # | project | techniques | outcome |
 |---|---|---|---|
 
+## Local Spark cluster
+
+[cluster/](cluster) has the multi-node standalone cluster from chapter 8, with Docker Compose (master, workers, history server; tested in CI) and a PowerShell version that runs the same topology natively on Windows.
+
 ## Running it
 
 ```
