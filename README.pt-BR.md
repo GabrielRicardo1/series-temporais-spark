@@ -11,8 +11,11 @@ Todo modelo é comparado com a previsão ingênua e a ingênua sazonal e avaliad
 | # | projeto | técnicas | o que saiu dele |
 |---|---|---|---|
 | 01 | [Usuários ativos em um site](projects/01-active-users) | decomposição, ADF e KPSS, log, Box-Cox e diferenciação, suavização exponencial, ARIMA, SARIMAX, backtest semanal com janela expansiva, regressão de hora da semana | O curso compara RMSE em log com RMSE em usuários; na mesma escala o ARIMA dele empata com a ingênua e a ingênua sazonal de 24 horas ganha dos cinco modelos do curso. Em 13 origens semanais, um modelo de hora da semana com tendência tem MAE de 67 contra 85 da ingênua sazonal semanal e 139 do SARIMAX do curso, e também ganha nas visualizações horárias da Wikipédia (MAE 14% menor) |
+| 04 | [Testes estatísticos em preços de ações](projects/04-stock-statistics) | normalidade, Levene, ADF/KPSS/Phillips-Perron, Ljung-Box, ARCH-LM, GARCH(1,1), Granger com erros robustos e controle de mercado, Benjamini-Hochberg, `applyInPandas`/`mapInPandas` no Dow 30 | A causalidade de Granger do curso no preço (MSFT para AAPL, p < 0,001) some no retorno quando o SPY entra como controle (p = 0,48) e não melhora a previsão fora da amostra; dos 870 pares do Dow 30, um sobrevive a FDR de 5% |
 
 ![Uma semana da validação: observado, SARIMAX do curso, ingênua sazonal semanal e o modelo de hora da semana, projeto 1](projects/01-active-users/figures/validation_week.png)
+
+![p-valor do teste de Granger, Microsoft para Apple, em quatro versões do teste, projeto 4](projects/04-stock-statistics/figures/granger_specs.png)
 
 ## Cluster Spark local
 

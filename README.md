@@ -11,8 +11,11 @@ Every model is compared with the naive and seasonal naive forecasts and evaluate
 | # | project | techniques | outcome |
 |---|---|---|---|
 | 01 | [Active users on a website](projects/01-active-users) | decomposition, ADF and KPSS, log, Box-Cox and differencing, exponential smoothing, ARIMA, SARIMAX, weekly expanding-window backtest, hour-of-week regression | The course compares RMSE in log against RMSE in users; on one scale its ARIMA ties with the naive forecast and the 24-hour seasonal naive beats all five course models. Over 13 weekly origins an hour-of-week model with trend has MAE 67 against 85 for the weekly seasonal naive and 139 for the course SARIMAX, and it also wins on hourly Wikipedia pageviews (14% lower MAE) |
+| 04 | [Statistical tests on stock prices](projects/04-stock-statistics) | normality, Levene, ADF/KPSS/Phillips-Perron, Ljung-Box, ARCH-LM, GARCH(1,1), Granger with robust errors and market control, Benjamini-Hochberg, `applyInPandas`/`mapInPandas` over the Dow 30 | The course's Granger result on prices (MSFT to AAPL, p < 0.001) disappears on returns once SPY enters as a control (p = 0.48) and does not improve out-of-sample forecasts; of 870 Dow 30 pairs, one survives a 5% FDR |
 
 ![One validation week: observed, course SARIMAX, weekly seasonal naive and the hour-of-week model, project 1](projects/01-active-users/figures/validation_week.png)
+
+![p-value of the Granger test, Microsoft to Apple, under four versions of the test, project 4](projects/04-stock-statistics/figures/granger_specs.png)
 
 ## Local Spark cluster
 

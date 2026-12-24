@@ -9,3 +9,5 @@ requests
 matplotlib
 jupyter
 pytest
+arch
+yfinance
