@@ -12,3 +12,5 @@ pytest
 arch
 yfinance
 psycopg[binary]
+pmdarima
+openpyxl

@@ -65,6 +65,8 @@ jobs:
         run: |
           docker exec spark-master spark-submit /opt/spark/projects/02-sales-forecast/jobs/train.py --model /opt/spark/output/sales_model
           docker exec spark-master spark-submit /opt/spark/projects/02-sales-forecast/jobs/deploy.py --model /opt/spark/output/sales_model --out /opt/spark/output/forecast.csv
+      - name: project 5 job on the cluster
+        run: docker exec spark-master spark-submit projects/05-energy-demand/jobs/state_backtest.py --out /opt/spark/output/05-energy-demand --states SP PR --no-auto --step 12
       - name: project 6 job on the cluster
         run: docker exec spark-master spark-submit projects/06-irregular-series/jobs/train.py --out /opt/spark/output/06-irregular-series
       - name: project 4 job on the cluster
