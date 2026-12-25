@@ -2,7 +2,7 @@
 
 [English](README.md) · **Português**
 
-Primeira parte do projeto completo com Databricks, capítulos 19 e 20 do curso. Um PostgreSQL faz o papel de sistema de origem, com uma tabela de clientes e uma de vendas. O Airbyte copia as duas para o Databricks, e um notebook lá dentro calcula o faturamento por produto e grava o resultado como tabela no catálogo `dsa_work_env`. A segunda parte entra nesta mesma pasta.
+Primeira parte do projeto completo com Databricks, capítulos 19 e 20 do curso. Um PostgreSQL faz o papel de sistema de origem, com uma tabela de clientes e uma de vendas. O Airbyte copia as duas para o Databricks, e um notebook lá dentro calcula o faturamento por produto e grava o resultado como tabela no catálogo `dsa_work_env`. A segunda parte do projeto não está no repositório.
 
 ```mermaid
 flowchart LR

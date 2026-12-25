@@ -2,7 +2,7 @@
 
 [English](README.md) · **Português**
 
-Anotações e projetos do curso Modelagem de Séries Temporais e Real-Time Analytics com Apache Spark e Databricks, um dos seis da Formação Cientista de Dados 4.0 da Data Science Academy.
+Anotações e projetos do curso Modelagem de Séries Temporais e Real-Time Analytics com Apache Spark e Databricks, um dos seis da Formação Cientista de Dados 4.0 da Data Science Academy. Estão aqui sete dos dez projetos do curso, com o cluster do capítulo 8 e a primeira parte do estudo de caso com Databricks; os projetos 3, 7 e 10 e a segunda parte do estudo de caso ficaram de fora.
 
 Todo modelo é comparado com a previsão ingênua e a ingênua sazonal e avaliado só em dados posteriores à origem da previsão (janela expansiva, nunca sorteando linhas). O que é comum a todos os projetos fica em [`tslib`](tslib): métricas (MAE, RMSE, sMAPE, MASE), referências e o laço de backtest. Quando a base do curso é sintética ou pouco clara, o projeto roda também numa série pública (carga de energia do ONS, acessos da Wikimedia, cotações da B3). O texto dos notebooks e os gráficos estão em português; código, nomes de arquivo e comentários, em inglês.
 

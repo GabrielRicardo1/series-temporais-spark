@@ -2,7 +2,7 @@
 
 **English** · [Português](README.pt-BR.md)
 
-First part of the course's end-to-end Databricks project, chapters 19 and 20. A PostgreSQL database plays the source system, with a customers table and a sales table. Airbyte copies both into Databricks, and a notebook there computes revenue by product and saves the result as a table in the `dsa_work_env` catalog. The second part will go in this same folder.
+First part of the course's end-to-end Databricks project, chapters 19 and 20. A PostgreSQL database plays the source system, with a customers table and a sales table. Airbyte copies both into Databricks, and a notebook there computes revenue by product and saves the result as a table in the `dsa_work_env` catalog. The second part of the project is not in this repository.
 
 ```mermaid
 flowchart LR

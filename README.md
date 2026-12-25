@@ -2,7 +2,7 @@
 
 **English** · [Português](README.pt-BR.md)
 
-Notes and projects from the course Time Series Modeling and Real-Time Analytics with Apache Spark and Databricks, one of the six courses in the Data Science Academy's Data Scientist 4.0 program.
+Notes and projects from the course Time Series Modeling and Real-Time Analytics with Apache Spark and Databricks, one of the six courses in the Data Science Academy's Data Scientist 4.0 program. Seven of the ten course projects are here, with the chapter 8 cluster and the first part of the Databricks case study; projects 3, 7 and 10 and the second part of the case study were left out.
 
 Every model is compared with the naive and seasonal naive forecasts and evaluated only on data after the forecast origin (expanding window, never shuffled rows). The shared pieces for that live in [`tslib`](tslib): metrics (MAE, RMSE, sMAPE, MASE), baselines and the backtest loop. Where the course data is synthetic or unclear, the project also runs on a public series (ONS electricity load, Wikimedia pageviews, B3 quotes). Notebook text and charts are in Portuguese; code, file names and comments are in English.
 
